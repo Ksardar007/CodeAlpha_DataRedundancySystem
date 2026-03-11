@@ -1,0 +1,2 @@
+DATABASE = "data/database.db"
+SIMILARITY_THRESHOLD = 0.90
